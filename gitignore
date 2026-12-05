@@ -1,0 +1,33 @@
+# Secrets et paramètres locaux
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Images et disques virtuels volumineux
+*.iso
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.qcow2
+*.vma
+*.ova
+*.ovf
+
+# Sauvegardes et exports locaux
+*.backup
+*.dump
+*.log
+*.bak
+*.vmem
+*.vmsn
+*.nvram
+
+# Exports / preuves brutes non expurgés
+evidence/raw/
+evidence/private/
+evidence/collected/
